@@ -1,6 +1,10 @@
 # Standard Permissions
 `cp.helpmenu` | Zeigt dir das Menü mit dem Befehlen im Spiel an
 
+
+***
+
+
 # Administrative Permissions
 ## Sonstige
 `cp.changedefaultgroup` | Verändert die Gruppe, die Spieler bekommen wenn sie das erste mal joinen
@@ -16,6 +20,10 @@
 `cp.removeworldperm` | Entferne eine Permission aus einer Welt
 `cp.removeplayerperm` | Entferne eine Permission von einem Spieler
 `cp.removeplayerworldperm` | Entferne eine Permission von einem Spieler in einer bestimmten Welt
+
+
+***
+
 
 # OP Permissions
 `cp.*` und `*` | Vorsicht bei diesen Permissions können die User alle Befehle im Plugin ausführen
