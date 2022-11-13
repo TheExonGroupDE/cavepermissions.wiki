@@ -18,7 +18,7 @@ Hier kannst du alle Gruppen auf dem Server nachlesen
 
 
 `/cp agroup [Gruppenname] [Gruppen-Priorität]`                                                                                                                 
-
+Hier kannst du neue Gruppen erstellen
 > Erklärung Gruppen-Priorität: Diese Priorität hängt mit der Tablist zusammen und setzt die Spieler, je nach höhe dieser Prio höher oder tiefer                
 >                              Wenn die User Gruppe **1000** Priorität hat und die Admin Gruppe **1** wird diese über den User stehen
 
