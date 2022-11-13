@@ -1,5 +1,5 @@
 # Standard Permissions
-`cp.helpmenu` | Zeigt dir das Menü mit dem Befehlen im Spiel an
+> `cp.helpmenu` | Zeigt dir das Menü mit dem Befehlen im Spiel an
 
 
 ***
