@@ -8,3 +8,12 @@
 `/cp`                                                                                                                                                             
 Öffne hiermit die Befehlsliste im Spiel                                                                                                                            
 (Du kannst über die Befehle mit deiner Maus gehen, und eine nähere Beschreibung dessen erhalten)                                                                
+
+`/cp listgroup`                                                                                                                                                 
+Hier kannst du alle Gruppen auf dem Server nachlesen                                                                                                            
+
+`/cp chdflgroup [Gruppennamen]`                                                                                                                                   
+Ändere die Standard Gruppe die du über den `/cp listgroup` Befehl markiert siehst.                                                                             
+* Alle Spieler aus der Standard Gruppe werden der neuen Standard Gruppe zugeteilt                                                                             
+
+`/cp agroup [Gruppenname] [Gruppen-Priorität]`                                                                                                                 
