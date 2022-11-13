@@ -16,4 +16,9 @@ Hier kannst du alle Gruppen auf dem Server nachlesen
 Ändere die Standard Gruppe die du über den `/cp listgroup` Befehl markiert siehst.                                                                             
 * Alle Spieler aus der Standard Gruppe werden der neuen Standard Gruppe zugeteilt                                                                             
 
+
 `/cp agroup [Gruppenname] [Gruppen-Priorität]`                                                                                                                 
+
+> Erklärung Gruppen-Priorität: Diese Priorität hängt mit der Tablist zusammen und setzt die Spieler, je nach höhe dieser Prio höher oder tiefer                
+>                              Wenn die User Gruppe **1000** Priorität hat und die Admin Gruppe **1** wird diese über den User stehen
+
