@@ -9,7 +9,7 @@
 ## Sonstige
 > `cp.changedefaultgroup` | Verändert die Gruppe, die Spieler bekommen wenn sie das erste mal joinen
 ### Add-Permissions
-> `cp.addgroup` | Erstelle eine Gruppe auf dem Server
+> `cp.addgroup` | Erstelle eine Gruppe auf dem Server                                                                                                          
 > `cp.addgroupperm` | Füge eine Permission zu der Gruppe hinzu
 > `cp.addworldperm` | Füge einer Gruppe in deiner Welt die Permission hinzu
 > `cp.addplayerperm` | Füge eine Permission zu einem Spieler hinzu
