@@ -6,11 +6,10 @@ Zeigt dir das Menü mit dem Befehlen im Spiel an
 ***
 
 
-# Administrative Permissions                                                                                                                                                             
-## Sonstige                                                                                                                                                                
-`cp.changedefaultgroup`                                                                                                                                         
-Verändert die Gruppe, die Spieler bekommen wenn sie das erste mal joinen                                                                                                                                               
+# Administrative Permissions                                                                                                                                                                                                                         
 ### Set-Permissions                                                                                                                                                     
+`cp.setdefaultgroup`                                                                                                                                         
+Verändert die Gruppe, die Spieler bekommen wenn sie das erste mal joinen                                                                                             
 `cp.setgroup`                                                                                                                                                        
 Setze die Gruppe von einem Spieler                                                                                                                                                                                                                                                                  
 ### Del-Permissions                                                                                                                                                  
