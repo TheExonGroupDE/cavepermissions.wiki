@@ -14,7 +14,7 @@ Verändert die Gruppe, die Spieler bekommen wenn sie das erste mal joinen
 `cp.setgroup`                                                                                                                                                        
 Setze die Gruppe von einem Spieler                                                                                                                                                                                                                                                                  
 ### Del-Permissions                                                                                                                                                  
-`cp.delgroup`
+`cp.delgroup`                                                                                                                                                          
 Entferne von einem Spieler die Gruppe                                                                                                                        
 > Er wird somit wieder in die Default Gruppe gesteckt                                                                                                            
 ### Add-Permissions                                                                                                                                                
