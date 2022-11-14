@@ -12,7 +12,7 @@ Zeigt dir das Menü mit dem Befehlen im Spiel an
 Verändert die Gruppe, die Spieler bekommen wenn sie das erste mal joinen                                                                                                                                               
 ### Set-Permissions                                                                                                                                                     
 `cp.setgroup`                                                                                                                                                        
-Setze die Gruppe von einem Spieler                                                                                                                                     
+Setze die Gruppe von einem Spieler                                                                                                                                                                                                                                                                  
 ### Del-Permissions                                                                                                                                                  
 `cp.delgroup`
 Entferne von einem Spieler die Gruppe                                                                                                                        
