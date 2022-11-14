@@ -12,10 +12,16 @@
 `/cp listgroup`                                                                                                                                                 
 Hier kannst du alle Gruppen auf dem Server nachlesen                                                                                                            
 
-`/cp chdflgroup [Gruppennamen]`                                                                                                                                   
+`/cp setdflgroup [Gruppennamen]`                                                                                                                                   
 Ändere die Standard Gruppe die du über den `/cp listgroup` Befehl markiert siehst.                                                                             
 * Alle Spieler aus der Standard Gruppe werden der neuen Standard Gruppe zugeteilt                                                                             
 
+`/cp setgroup [Spielername] [Gruppenname]`                                                                                                                       
+Setze einem Spieler eine Gruppe                                                                                                                               
+
+`/cp delgroup [Spielername]`                                                                                                                                  
+Entferne die Gruppe eines Spielers                                                                                                                           
+> Er wird somit wieder in die Default Gruppe gesteckt                                                                                                                
 
 `/cp agroup [Gruppenname] [Gruppen-Priorität]`                                                                                                                 
 Hier kannst du neue Gruppen erstellen
